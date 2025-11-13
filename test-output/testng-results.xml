@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-13T12:34:42 SAST" name="Selenium Suite" finished-at="2025-11-13T12:34:46 SAST" duration-ms="4317">
+    <groups>
+    </groups>
+    <test started-at="2025-11-13T12:34:42 SAST" name="Login Tests" finished-at="2025-11-13T12:34:46 SAST" duration-ms="4317">
+      <class name="com.vasavi.tests.LoginTests">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb]" started-at="2025-11-13T12:34:42 SAST" name="setupReport" finished-at="2025-11-13T12:34:42 SAST" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="setup(java.lang.reflect.Method)[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb]" started-at="2025-11-13T12:34:42 SAST" name="setup" finished-at="2025-11-13T12:34:43 SAST" duration-ms="1334" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.vasavi.tests.LoginTests.invalidLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidLogin()[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb]" started-at="2025-11-13T12:34:43 SAST" name="invalidLogin" finished-at="2025-11-13T12:34:44 SAST" duration-ms="1037" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb]" started-at="2025-11-13T12:34:44 SAST" name="tearDown" finished-at="2025-11-13T12:34:45 SAST" duration-ms="133" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidLogin status=SUCCESS method=LoginTests.invalidLogin()[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup(java.lang.reflect.Method)[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb]" started-at="2025-11-13T12:34:45 SAST" name="setup" finished-at="2025-11-13T12:34:45 SAST" duration-ms="630" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.vasavi.tests.LoginTests.validLogin()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validLogin()[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb]" started-at="2025-11-13T12:34:45 SAST" name="validLogin" finished-at="2025-11-13T12:34:46 SAST" duration-ms="1021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb]" started-at="2025-11-13T12:34:46 SAST" name="tearDown" finished-at="2025-11-13T12:34:46 SAST" duration-ms="131" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLogin status=SUCCESS method=LoginTests.validLogin()[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownReport()[pri:0, instance:com.vasavi.tests.LoginTests@5aa9e4eb]" started-at="2025-11-13T12:34:46 SAST" name="tearDownReport" finished-at="2025-11-13T12:34:47 SAST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+      </class> <!-- com.vasavi.tests.LoginTests -->
+    </test> <!-- Login Tests -->
+  </suite> <!-- Selenium Suite -->
+</testng-results>
